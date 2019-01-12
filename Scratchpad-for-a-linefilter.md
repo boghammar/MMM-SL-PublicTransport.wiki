@@ -6,12 +6,15 @@ Potential new config along the lines that if present you need to list all lines,
 
 ````
    ...
-   stationid: [
+   stations: [
      {
-       id: nnnnn,
-       name: 'name',
-       lines: [ //Optional 
-         {line: nnnn, dir: n},
+       stationId: nnnnn,
+       stationName: 'name',
+       lines: [ //Optional, if excluded show all departures 
+         {
+           line: nnnn, 
+           direction: n    //Optional, if exluded show all directions or if ``direction`` is configured only that direction.
+         },
        ]
      },
    ]
